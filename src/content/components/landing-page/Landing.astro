@@ -11,7 +11,9 @@ const translations = currentLocale === 'en'
   : await import('../../i18n/es.json');
 
 const t = translations.default;
-const concurso2026Url = "https://docs.google.com/document/d/e/2PACX-1vQvpZzvKHKiwQ2vdsF5l80kFCod0W9OYKemUfIhCU5GBzIDjcQiMC4kQZwsoxDpGQ/pub";
+const concurso2026Url = currentLocale === 'en'
+  ? '/en/news/concurso2026'
+  : '/news/concurso2026';
 ---
 <LandingBanner href={concurso2026Url}>
   <p>{t["landing.announcement.concurso2026"]}</p>
