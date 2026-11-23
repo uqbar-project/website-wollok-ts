@@ -1,0 +1,136 @@
+---
+title: Concurso Wollok Game 2026
+description: Juegos participantes
+sidebar:
+    order: 1
+---
+
+Nos vemos el **sábado 28 de Noviembre en [UNQ](https://maps.app.goo.gl/7D8q2hS5u3vCYMVAA)** para anunciar los juegos ganadores!
+
+Además de los juegos tendremos _presentaciones de estudiantes y docentes_.
+Vayan jugando que podrán **votar a sus favoritos**! 🎮
+
+No te lo pierdas! 
+_Más info en [la bitácora del concurso](https://docs.google.com/document/d/e/2PACX-1vQvpZzvKHKiwQ2vdsF5l80kFCod0W9OYKemUfIhCU5GBzIDjcQiMC4kQZwsoxDpGQ/pub)._
+
+![Concurso 2026](../../../assets/flyer-concurso-2026.jpeg)
+
+## Juegos
+Este año contamos con **16 juegos** participantes
+
+<div class="container">
+    <ol class="list-group">
+        <li class="list-group-item">
+            <a target="_blank" href="https://obj1-unahur-2026s1.github.io/tp-final-wollok-game-alfa/">4 en linea</a>
+            <small style="font-size: 0.7em;">
+                -
+                <a target="_blank" href="https://github.com/obj1-unahur-2026s1/tp-final-wollok-game-alfa.git">Repositorio</a>
+            </small>
+        </li>
+        <li class="list-group-item">
+            <a target="_blank" href="https://ramitdev.github.io/wollok-game-self-y-sus-amigos/">Deep Keep</a>
+            <small style="font-size: 0.7em;">
+                -
+                <a target="_blank" href="https://github.com/RamitDev/wollok-game-self-y-sus-amigos">Repositorio</a>
+            </small>
+        </li>
+        <li class="list-group-item">
+            <a target="_blank" href="https://pdepjm.github.io/2026-o-game-objetoms/">&lt;Buffet Albert-Einstein&gt;</a>
+            <small style="font-size: 0.7em;">
+                -
+                <a target="_blank" href="https://github.com/pdepjm/2026-o-game-objetoms">Repositorio</a>
+            </small>
+        </li>
+        <li class="list-group-item">
+            <a target="_blank" href="https://pdep-lunes-tarde.github.io/2026-objetos-tp-integrador-syntax-error-2/?utm_source=chatgpt.com">Último Tren</a>
+            <small style="font-size: 0.7em;">
+                -
+                <a target="_blank" href="https://github.com/pdep-lunes-tarde/2026-objetos-tp-integrador-syntax-error-2">Repositorio</a>
+            </small>
+        </li>
+        <li class="list-group-item">
+            <a target="_blank" href="https://joavazquez-pixel.github.io/Risidinivol/">Risidinivol</a>
+            <small style="font-size: 0.7em;">
+                -
+                <a target="_blank" href="https://github.com/joavazquez-pixel/Risidinivol">Repositorio</a>
+            </small>
+        </li>
+        <li class="list-group-item">
+            <a target="_blank" href="https://encar15.github.io/el-ultimo-mate-del-chiqui/">El Último Mate del Chiqui</a>
+            <small style="font-size: 0.7em;">
+                -
+                <a target="_blank" href="https://github.com/Encar15/el-ultimo-mate-del-chiqui">Repositorio</a>
+            </small>
+        </li>
+        <li class="list-group-item">
+            <a target="_blank" href="https://xection18.github.io/KikeGame/">KikeGame</a>
+            <small style="font-size: 0.7em;">
+                -
+                <a target="_blank" href="https://github.com/Xection18/KikeGame">Repositorio</a>
+            </small>
+        </li>
+        <li class="list-group-item">
+            <a target="_blank" href="https://oteromarianofelipe.github.io/PlantasvsZombies/">Plantas vs Zombies</a>
+            <small style="font-size: 0.7em;">
+                -
+                <a target="_blank" href="https://github.com/OteroMarianoFelipe/PlantasvsZombies">Repositorio</a>
+            </small>
+        </li>
+        <li class="list-group-item">
+            <a target="_blank" href="https://victoria-vc.github.io/utn-cross/">UTN Cross</a>
+            <small style="font-size: 0.7em;">
+                -
+                <a target="_blank" href="https://github.com/victoria-vc/utn-cross">Repositorio</a>
+            </small>
+        </li>
+        <li class="list-group-item">
+            <a target="_blank" href="https://emikdev.github.io/Zathura-Game/">Zathura-Game</a>
+            <small style="font-size: 0.7em;">
+                -
+                <a target="_blank" href="https://github.com/emikdev/Zathura-Game">Repositorio</a>
+            </small>
+        </li>
+        <li class="list-group-item">
+            <a target="_blank" href="https://ailentanneur.github.io/PandaSnack/">PandaSnack</a>
+            <small style="font-size: 0.7em;">
+                -
+                <a target="_blank" href="https://github.com/AILENTANNEUR/PandaSnack">Repositorio</a>
+            </small>
+        </li>
+        <li class="list-group-item">
+            <a target="_blank" href="https://github.com/wollok/ejemplo-acelerometro">Tilt Maze</a>
+            <small style="font-size: 0.7em;">
+                -
+                <a target="_blank" href="https://github.com/wollok/ejemplo-acelerometro">Repositorio</a>
+            </small>
+        </li>
+        <li class="list-group-item">
+            <a target="_blank" href="https://troyanowollok.github.io/let-him-cook-WollokGame/">Let Him Cook</a>
+            <small style="font-size: 0.7em;">
+                -
+                <a target="_blank" href="https://github.com/troyanoWollok/let-him-cook-WollokGame">Repositorio</a>
+            </small>
+        </li>
+        <li class="list-group-item">
+            <a target="_blank" href="https://matheonehuencastillo-cmyk.github.io/wollok-game-masterclass/">Corredor Del Laberinto</a>
+            <small style="font-size: 0.7em;">
+                -
+                <a target="_blank" href="https://github.com/matheonehuencastillo-cmyk/wollok-game-masterclass">Repositorio</a>
+            </small>
+        </li>
+        <li class="list-group-item">
+            <a target="_blank" href="https://juanpabloroman-utn.github.io/ChiquiMagiaGame-concurso-Wollok-2026/">Chiqui Magia Game</a>
+            <small style="font-size: 0.7em;">
+                -
+                <a target="_blank" href="https://github.com/JuanPabloRoman-utn/ChiquiMagiaGame-concurso-Wollok-2026.git">Repositorio</a>
+            </small>
+        </li>
+        <li class="list-group-item">
+            <a target="_blank" href="https://rhornamasias.github.io/messi-game/">Messi's Game</a>
+            <small style="font-size: 0.7em;">
+                -
+                <a target="_blank" href="https://github.com/rhornamasias/messi-game.git">Repositorio</a>
+            </small>
+        </li>
+    </ol>
+</div>

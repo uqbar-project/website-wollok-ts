@@ -2,7 +2,7 @@
 title: Concurso Wollok Game 2024
 description: Juegos participantes
 sidebar:
-    order: 2
+    order: 3
 ---
 
 El sábado 14 de Diciembre nos jutamos en UTN para anunciar los ganadores y entregar los premios!

@@ -2,7 +2,7 @@
 title: Concurso Wollok Game 2025
 description: Juegos participantes
 sidebar:
-    order: 1
+    order: 2
 ---
 El sábado 13 de Diciembre nos jutamos en UNAHUR para anunciar los ganadores y entregar los premios!
 
