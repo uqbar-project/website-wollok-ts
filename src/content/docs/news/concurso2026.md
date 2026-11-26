@@ -16,7 +16,7 @@ _Más info en [la bitácora del concurso](https://docs.google.com/document/d/e/2
 ![Concurso 2026](../../../assets/flyer-concurso-2026.jpeg)
 
 ## Juegos
-Este año contamos con **16 juegos** participantes
+Este año contamos con **17 juegos** participantes
 
 <div class="container">
     <ol class="list-group">
@@ -130,6 +130,13 @@ Este año contamos con **16 juegos** participantes
             <small style="font-size: 0.7em;">
                 -
                 <a target="_blank" href="https://github.com/rhornamasias/messi-game.git">Repositorio</a>
+            </small>
+        </li>
+        <li class="list-group-item">
+            <a target="_blank" href="https://vinibitcode.github.io/ConcursoWollokGame2026/">60 Objects!</a>
+            <small style="font-size: 0.7em;">
+                -
+                <a target="_blank" href="https://github.com/ViniBitCode/ConcursoWollokGame2026">Repositorio</a>
             </small>
         </li>
     </ol>
