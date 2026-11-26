@@ -49,10 +49,10 @@ Este año contamos con **16 juegos** participantes
             </small>
         </li>
         <li class="list-group-item">
-            <a target="_blank" href="https://joavazquez-pixel.github.io/Risidinivol/">Risidinivol</a>
+            <a target="_blank" href="https://pdepjm.github.io/2026-o-game-un-pelado-un-enano-un-gordo-y-un-ciego/">Risidinivol</a>
             <small style="font-size: 0.7em;">
                 -
-                <a target="_blank" href="https://github.com/joavazquez-pixel/Risidinivol">Repositorio</a>
+                <a target="_blank" href="https://github.com/pdepjm/2026-o-game-un-pelado-un-enano-un-gordo-y-un-ciego">Repositorio</a>
             </small>
         </li>
         <li class="list-group-item">
