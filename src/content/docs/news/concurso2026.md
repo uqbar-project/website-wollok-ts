@@ -16,7 +16,7 @@ _Más info en [la bitácora del concurso](https://docs.google.com/document/d/e/2
 ![Concurso 2026](../../../assets/flyer-concurso-2026.jpeg)
 
 ## Juegos
-Este año contamos con **17 juegos** participantes
+Este año contamos con **18 juegos** participantes
 
 <div class="container">
     <ol class="list-group">
@@ -137,6 +137,13 @@ Este año contamos con **17 juegos** participantes
             <small style="font-size: 0.7em;">
                 -
                 <a target="_blank" href="https://github.com/ViniBitCode/ConcursoWollokGame2026">Repositorio</a>
+            </small>
+        </li>
+        <li class="list-group-item">
+            <a target="_blank" href="https://pdep-mit.github.io/tp-wg-2026-sabiduria-Nontendo/">La Legenda de Celda</a>
+            <small style="font-size: 0.7em;">
+                -
+                <a target="_blank" href="https://github.com/pdep-mit/tp-wg-2026-sabiduria-Nontendo">Repositorio</a>
             </small>
         </li>
     </ol>
