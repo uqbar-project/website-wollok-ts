@@ -5,15 +5,26 @@ sidebar:
     order: 1
 ---
 
-Nos vemos el **sábado 28 de Noviembre en [UNQ](https://maps.app.goo.gl/7D8q2hS5u3vCYMVAA)** para anunciar los juegos ganadores!
+El sábado 28 de Noviembre nos juntamos en UNQ para anunciar los ganadores y entregar los premios!
 
-Además de los juegos tendremos _presentaciones de estudiantes y docentes_.
-Vayan jugando que podrán **votar a sus favoritos**! 🎮
-
-No te lo pierdas! 
 _Más info en [la bitácora del concurso](https://docs.google.com/document/d/e/2PACX-1vQvpZzvKHKiwQ2vdsF5l80kFCod0W9OYKemUfIhCU5GBzIDjcQiMC4kQZwsoxDpGQ/pub)._
 
-![Concurso 2026](../../../assets/flyer-concurso-2026.jpeg)
+![Entrega Premios](../../../assets/wgame-concurso-2026-unq.jpeg)
+
+
+## Premios
+
+**Ganador del concurso &#127942;** - _Buffet Albert Einstein_
+
+**Juego con mas "aura"** - _Tilt Maze_
+
+**Favorito del publico** - _Zathura_
+
+**Mejor arte** - _Risidinivol_
+
+**Mejor jugabilidad** - _Let Him Cook_
+
+**Mejor narrativa** - _El Último Mate del Chiqui_
 
 ## Juegos
 Este año contamos con **18 juegos** participantes

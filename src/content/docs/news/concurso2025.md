@@ -4,7 +4,7 @@ description: Juegos participantes
 sidebar:
     order: 2
 ---
-El sábado 13 de Diciembre nos jutamos en UNAHUR para anunciar los ganadores y entregar los premios!
+El sábado 13 de Diciembre nos juntamos en UNAHUR para anunciar los ganadores y entregar los premios!
 
 _Más info en [la bitácora del concurso](https://docs.google.com/document/d/e/2PACX-1vRP4cpaTBdel3Yrc6E9V6ia1NZTf31ufxa9D7wQ4msj5QjdZZJD0xXmUSVOzpjjhQ/pub)._
 
